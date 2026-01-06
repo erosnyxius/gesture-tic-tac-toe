@@ -10,7 +10,7 @@ An interactive, touchless Tic-Tac-Toe game powered by Computer Vision. This proj
 - **Smart UI:** Includes a progress-bar reset button and automatic win-line detection.
 
 ## Tech Stack
-- **Python 3.x**
+- **Python 3.11 or Above**
 - **OpenCV:** Video processing and UI drawing.
 - **MediaPipe:** Hand landmark detection.
 - **NumPy:** Mathematical calculations for gesture distances.
@@ -31,6 +31,10 @@ cd gesture-tic-tac-toe
 
 2. **Install dependencies:**
 Using the provided `requirements.txt`:
+
+```bash
+python.exe -m pip install --upgrade pip
+```
 
 ```bash
 pip install -r requirements.txt
