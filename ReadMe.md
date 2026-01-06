@@ -29,12 +29,17 @@ git clone https://github.com/erosnyxius/gesture-tic-tac-toe.git
 cd gesture-tic-tac-toe
 ```
 
-2. **Install dependencies:**
-Using the provided `requirements.txt`:
-
+Update pip For Windows
 ```bash
-python.exe -m pip install --upgrade pip
+python.exe -m pip install --upgrade pip 
 ```
+
+Update pip For Linux
+```bash
+python -m pip install --upgrade pip
+```
+
+2. **Install dependencies:**
 
 ```bash
 pip install -r requirements.txt
