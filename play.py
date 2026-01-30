@@ -188,11 +188,11 @@ while cap.isOpened():
         cv2.line(frame, p1, p2, line_color, 15)
 
         msg = f"Player {winner} Wins!"
-        size = cv2.getTextSize(msg, cv2.FONT_HERSHEY_SIMPLEX, 2, 5)[0]
+        size = cv2.getTextSize(msg, cv2.FONT_HERSHEY_SIMPLEX, 0.8, 3)[0]
         cv2.putText(
             frame, msg,
-            ((WIDTH - size[0]) // 2, HEIGHT // 2),
-            cv2.FONT_HERSHEY_SIMPLEX, 2, WIN_TEXT_COLOR, 5
+            (10, HEIGHT - 10), 
+            cv2.FONT_HERSHEY_SIMPLEX, 0.8, WIN_TEXT_COLOR, 2
         )
 
     cv2.imshow("Tic Tac Toe", frame)
